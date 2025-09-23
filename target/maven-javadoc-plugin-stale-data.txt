@@ -1,0 +1,42 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+--no-fonts
+-encoding
+'UTF-8'
+-protected
+--release
+24
+-sourcepath
+'C:/Users/Alejandro Perez/Documents/NetBeansProjects/SupuestoPractico.Alejandro/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/Alejandro Perez/Documents/NetBeansProjects/SupuestoPractico.Alejandro/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'SupuestoPractico.Alejandro 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'SupuestoPractico.Alejandro 1.0-SNAPSHOT API'
+com.mycompany.supuestopractico.alejandro.Laboral
+C:\Users\Alejandro Perez\Documents\NetBeansProjects\SupuestoPractico.Alejandro\src\main\java = 1758111242203
+C:\Users\Alejandro Perez\Documents\NetBeansProjects\SupuestoPractico.Alejandro\target\reports\apidocs\allclasses-index.html = 1758621870827
+C:\Users\Alejandro Perez\Documents\NetBeansProjects\SupuestoPractico.Alejandro\target\reports\apidocs\allpackages-index.html = 1758621870836
+C:\Users\Alejandro Perez\Documents\NetBeansProjects\SupuestoPractico.Alejandro\target\reports\apidocs\element-list = 1758621870489
+C:\Users\Alejandro Perez\Documents\NetBeansProjects\SupuestoPractico.Alejandro\target\reports\apidocs\help-doc.html = 1758621871054
+C:\Users\Alejandro Perez\Documents\NetBeansProjects\SupuestoPractico.Alejandro\target\reports\apidocs\index-all.html = 1758621870962
+C:\Users\Alejandro Perez\Documents\NetBeansProjects\SupuestoPractico.Alejandro\target\reports\apidocs\index.html = 1758621870972
+C:\Users\Alejandro Perez\Documents\NetBeansProjects\SupuestoPractico.Alejandro\target\reports\apidocs\member-search-index.js = 1758621870851
+C:\Users\Alejandro Perez\Documents\NetBeansProjects\SupuestoPractico.Alejandro\target\reports\apidocs\module-search-index.js = 1758621870843
+C:\Users\Alejandro Perez\Documents\NetBeansProjects\SupuestoPractico.Alejandro\target\reports\apidocs\overview-tree.html = 1758621870757
+C:\Users\Alejandro Perez\Documents\NetBeansProjects\SupuestoPractico.Alejandro\target\reports\apidocs\package-search-index.js = 1758621870846
+C:\Users\Alejandro Perez\Documents\NetBeansProjects\SupuestoPractico.Alejandro\target\reports\apidocs\search.html = 1758621870967
+C:\Users\Alejandro Perez\Documents\NetBeansProjects\SupuestoPractico.Alejandro\target\reports\apidocs\tag-search-index.js = 1758621870853
+C:\Users\Alejandro Perez\Documents\NetBeansProjects\SupuestoPractico.Alejandro\target\reports\apidocs\type-search-index.js = 1758621870848
